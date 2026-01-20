@@ -1,0 +1,59 @@
+## IGNORE FILES FOR ASP.NET CORE
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.csproj.user
+*.vbproj.user
+*.userprefs
+*.cache
+*.log
+
+# Visual Studio Code
+.vscode/
+
+# ASP.NET Core
+**/bin/Debug/**
+**/bin/Release/**
+**/obj/**
+
+# NuGet
+packages/
+*.nupkg
+
+# Security
+secrets/
+appsettings.Production.json
+
+# Temporary files
+*.tmp
+*.temp
+*~
+Thumbs.db
+.DS_Store
+
+# IDE
+*.swp
+*.swo
+*~
+
+# OS generated files
+ehthumbs.db
+Icon?
+desktop.ini

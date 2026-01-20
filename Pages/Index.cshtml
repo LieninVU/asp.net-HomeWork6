@@ -1,0 +1,11 @@
+@page
+@model IndexModel
+@inject IGreetingService GreetingService
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">@GreetingService.GetGreeting()</h1>
+    <p>Current time: @DateTime.Now.ToString("HH:mm:ss")</p>
+</div>
